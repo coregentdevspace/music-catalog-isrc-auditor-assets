@@ -1,0 +1,1324 @@
+[
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S1",
+    "inputIndex": 0,
+    "isrcRaw": "USUG11904206",
+    "isrc": "USUG11904206",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "version": null,
+    "durationMs": 200040,
+    "durationRaw": "200040",
+    "recordingType": null,
+    "releaseTitle": "After Hours",
+    "releaseDate": "2020-03-20",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "pass",
+    "severity": "info",
+    "issueCount": 1,
+    "issueCodes": [
+      "SAME_ISRC_MULTIPLE_RELEASES"
+    ],
+    "primaryAction": null,
+    "issues": [
+      {
+        "code": "SAME_ISRC_MULTIPLE_RELEASES",
+        "severity": "info",
+        "evidence": {
+          "relatedRowIds": [
+            "S2"
+          ],
+          "relatedCount": 1,
+          "releaseTitles": [
+            "After Hours",
+            "Blinding Lights"
+          ]
+        },
+        "action": "No action needed if these are releases of the same recording."
+      }
+    ],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:23.513Z",
+      "matchScore": 100,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "908604612",
+        "title": "Blinding Lights",
+        "artists": [
+          "The Weeknd"
+        ],
+        "durationMs": 200000,
+        "isrc": "USUG11904206",
+        "url": "https://www.deezer.com/track/908604612",
+        "releaseTitle": "After Hours",
+        "releaseDate": "2020-03-20"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S2",
+    "inputIndex": 1,
+    "isrcRaw": "USUG11904206",
+    "isrc": "USUG11904206",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "version": null,
+    "durationMs": 200040,
+    "durationRaw": "200040",
+    "recordingType": null,
+    "releaseTitle": "Blinding Lights",
+    "releaseDate": "2019-11-29",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "pass",
+    "severity": "info",
+    "issueCount": 1,
+    "issueCodes": [
+      "SAME_ISRC_MULTIPLE_RELEASES"
+    ],
+    "primaryAction": null,
+    "issues": [
+      {
+        "code": "SAME_ISRC_MULTIPLE_RELEASES",
+        "severity": "info",
+        "evidence": {
+          "relatedRowIds": [
+            "S1"
+          ],
+          "relatedCount": 1,
+          "releaseTitles": [
+            "After Hours",
+            "Blinding Lights"
+          ]
+        },
+        "action": "No action needed if these are releases of the same recording."
+      }
+    ],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:23.513Z",
+      "matchScore": 100,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "908604612",
+        "title": "Blinding Lights",
+        "artists": [
+          "The Weeknd"
+        ],
+        "durationMs": 200000,
+        "isrc": "USUG11904206",
+        "url": "https://www.deezer.com/track/908604612",
+        "releaseTitle": "After Hours",
+        "releaseDate": "2020-03-20"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S3",
+    "inputIndex": 2,
+    "isrcRaw": "USSM12105970",
+    "isrc": "USSM12105970",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Easy On Me",
+    "artist": "Adele",
+    "version": null,
+    "durationMs": 224694,
+    "durationRaw": "224694",
+    "recordingType": null,
+    "releaseTitle": "Easy On Me",
+    "releaseDate": "2021-10-14",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "pass",
+    "severity": "info",
+    "issueCount": 1,
+    "issueCodes": [
+      "SAME_ISRC_MULTIPLE_RELEASES"
+    ],
+    "primaryAction": null,
+    "issues": [
+      {
+        "code": "SAME_ISRC_MULTIPLE_RELEASES",
+        "severity": "info",
+        "evidence": {
+          "relatedRowIds": [
+            "S4"
+          ],
+          "relatedCount": 1,
+          "releaseTitles": [
+            "Easy On Me",
+            "30"
+          ]
+        },
+        "action": "No action needed if these are releases of the same recording."
+      }
+    ],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:23.488Z",
+      "matchScore": 100,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "1522223672",
+        "title": "Easy On Me",
+        "artists": [
+          "Adele"
+        ],
+        "durationMs": 224000,
+        "isrc": "USSM12105970",
+        "url": "https://www.deezer.com/track/1522223672",
+        "releaseTitle": "Easy On Me",
+        "releaseDate": "2021-10-14"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S4",
+    "inputIndex": 3,
+    "isrcRaw": "US-SM1-21-05970",
+    "isrc": "USSM12105970",
+    "isrcFormatValid": true,
+    "isrcNormalization": "separators_removed",
+    "title": "Easy On Me",
+    "artist": "Adele",
+    "version": null,
+    "durationMs": 224694,
+    "durationRaw": "224694",
+    "recordingType": null,
+    "releaseTitle": "30",
+    "releaseDate": "2021-11-19",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "pass",
+    "severity": "info",
+    "issueCount": 1,
+    "issueCodes": [
+      "SAME_ISRC_MULTIPLE_RELEASES"
+    ],
+    "primaryAction": null,
+    "issues": [
+      {
+        "code": "SAME_ISRC_MULTIPLE_RELEASES",
+        "severity": "info",
+        "evidence": {
+          "relatedRowIds": [
+            "S3"
+          ],
+          "relatedCount": 1,
+          "releaseTitles": [
+            "Easy On Me",
+            "30"
+          ]
+        },
+        "action": "No action needed if these are releases of the same recording."
+      }
+    ],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:23.488Z",
+      "matchScore": 100,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "1522223672",
+        "title": "Easy On Me",
+        "artists": [
+          "Adele"
+        ],
+        "durationMs": 224000,
+        "isrc": "USSM12105970",
+        "url": "https://www.deezer.com/track/1522223672",
+        "releaseTitle": "Easy On Me",
+        "releaseDate": "2021-10-14"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S5",
+    "inputIndex": 4,
+    "isrcRaw": "USSM12200612",
+    "isrc": "USSM12200612",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "version": null,
+    "durationMs": 167303,
+    "durationRaw": "167303",
+    "recordingType": null,
+    "releaseTitle": "Harry's House",
+    "releaseDate": "2022-05-20",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "review",
+    "severity": "low",
+    "issueCount": 1,
+    "issueCodes": [
+      "DUPLICATE_ROW"
+    ],
+    "primaryAction": "Remove or merge the duplicate row(s).",
+    "issues": [
+      {
+        "code": "DUPLICATE_ROW",
+        "severity": "low",
+        "evidence": {
+          "relatedRowIds": [
+            "S6"
+          ],
+          "relatedCount": 1,
+          "groupSize": 2
+        },
+        "action": "Remove or merge the duplicate row(s)."
+      }
+    ],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:23.638Z",
+      "matchScore": 100,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "1703487577",
+        "title": "As It Was",
+        "artists": [
+          "Harry Styles"
+        ],
+        "durationMs": 167000,
+        "isrc": "USSM12200612",
+        "url": "https://www.deezer.com/track/1703487577",
+        "releaseTitle": "As It Was",
+        "releaseDate": "2022-03-31"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S6",
+    "inputIndex": 5,
+    "isrcRaw": "USSM12200612",
+    "isrc": "USSM12200612",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "version": null,
+    "durationMs": 167303,
+    "durationRaw": "167303",
+    "recordingType": null,
+    "releaseTitle": "Harry's House",
+    "releaseDate": "2022-05-20",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "review",
+    "severity": "low",
+    "issueCount": 1,
+    "issueCodes": [
+      "DUPLICATE_ROW"
+    ],
+    "primaryAction": "Remove or merge the duplicate row(s).",
+    "issues": [
+      {
+        "code": "DUPLICATE_ROW",
+        "severity": "low",
+        "evidence": {
+          "relatedRowIds": [
+            "S5"
+          ],
+          "relatedCount": 1,
+          "groupSize": 2
+        },
+        "action": "Remove or merge the duplicate row(s)."
+      }
+    ],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:23.638Z",
+      "matchScore": 100,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "1703487577",
+        "title": "As It Was",
+        "artists": [
+          "Harry Styles"
+        ],
+        "durationMs": 167000,
+        "isrc": "USSM12200612",
+        "url": "https://www.deezer.com/track/1703487577",
+        "releaseTitle": "As It Was",
+        "releaseDate": "2022-03-31"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S7",
+    "inputIndex": 6,
+    "isrcRaw": "GBAHS1600463",
+    "isrc": "GBAHS1600463",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "version": null,
+    "durationMs": 233712,
+    "durationRaw": "233712",
+    "recordingType": null,
+    "releaseTitle": "÷ (Deluxe)",
+    "releaseDate": "2017-03-03",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "review",
+    "severity": "high",
+    "issueCount": 3,
+    "issueCodes": [
+      "ISRC_METADATA_CONFLICT",
+      "ISRC_DURATION_VARIANCE",
+      "POSSIBLE_DUPLICATE_RECORDING"
+    ],
+    "primaryAction": "Review: the same ISRC carries different recording metadata. Confirm which recording the code belongs to.",
+    "issues": [
+      {
+        "code": "ISRC_METADATA_CONFLICT",
+        "severity": "high",
+        "evidence": {
+          "relatedRowIds": [
+            "S8"
+          ],
+          "relatedCount": 1,
+          "divergentFields": [
+            "version"
+          ],
+          "titleSimilarity": 1,
+          "artistSimilarity": 1
+        },
+        "action": "Review: the same ISRC carries different recording metadata. Confirm which recording the code belongs to."
+      },
+      {
+        "code": "ISRC_DURATION_VARIANCE",
+        "severity": "medium",
+        "evidence": {
+          "relatedRowIds": [
+            "S8"
+          ],
+          "relatedCount": 1,
+          "durationDeltaMs": 10712,
+          "toleranceMs": 5000
+        },
+        "action": "Review recording versions: the same ISRC has durations further apart than the tolerance."
+      },
+      {
+        "code": "POSSIBLE_DUPLICATE_RECORDING",
+        "severity": "medium",
+        "evidence": {
+          "relatedRowIds": [
+            "S9"
+          ],
+          "relatedCount": 1,
+          "confidence": "strong",
+          "durationCompared": true,
+          "relatedIsrcs": [
+            "GBAHS1700200"
+          ]
+        },
+        "action": "Review: different ISRCs look like the same recording. Confirm whether they are distinct versions."
+      }
+    ],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:23.952Z",
+      "matchScore": 100,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "139470659",
+        "title": "Shape of You",
+        "artists": [
+          "Ed Sheeran"
+        ],
+        "durationMs": 233000,
+        "isrc": "GBAHS1600463",
+        "url": "https://www.deezer.com/track/139470659",
+        "releaseTitle": "Shape of You",
+        "releaseDate": "2017-01-06"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S8",
+    "inputIndex": 7,
+    "isrcRaw": "GBAHS1600463",
+    "isrc": "GBAHS1600463",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Shape of You (Acoustic)",
+    "artist": "Ed Sheeran",
+    "version": null,
+    "durationMs": 223000,
+    "durationRaw": "223000",
+    "recordingType": null,
+    "releaseTitle": "Shape of You (Acoustic)",
+    "releaseDate": "2017-02-10",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "review",
+    "severity": "high",
+    "issueCount": 3,
+    "issueCodes": [
+      "ISRC_METADATA_CONFLICT",
+      "ISRC_DURATION_VARIANCE",
+      "REFERENCE_METADATA_MISMATCH"
+    ],
+    "primaryAction": "Review: the same ISRC carries different recording metadata. Confirm which recording the code belongs to.",
+    "issues": [
+      {
+        "code": "ISRC_METADATA_CONFLICT",
+        "severity": "high",
+        "evidence": {
+          "relatedRowIds": [
+            "S7"
+          ],
+          "relatedCount": 1,
+          "divergentFields": [
+            "version"
+          ],
+          "titleSimilarity": 1,
+          "artistSimilarity": 1
+        },
+        "action": "Review: the same ISRC carries different recording metadata. Confirm which recording the code belongs to."
+      },
+      {
+        "code": "ISRC_DURATION_VARIANCE",
+        "severity": "medium",
+        "evidence": {
+          "relatedRowIds": [
+            "S7"
+          ],
+          "relatedCount": 1,
+          "durationDeltaMs": 10712,
+          "toleranceMs": 5000
+        },
+        "action": "Review recording versions: the same ISRC has durations further apart than the tolerance."
+      },
+      {
+        "code": "REFERENCE_METADATA_MISMATCH",
+        "severity": "medium",
+        "evidence": {
+          "referenceTitle": "Shape of You",
+          "referenceArtists": [
+            "Ed Sheeran"
+          ],
+          "referenceDurationMs": 233000,
+          "matchScore": 75,
+          "coverage": 1,
+          "titleSimilarity": 1,
+          "artistSimilarity": 1,
+          "versionConflict": true,
+          "source": "deezer"
+        },
+        "action": "Review: the reference record for this ISRC has materially different metadata."
+      }
+    ],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:23.952Z",
+      "matchScore": 75,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "139470659",
+        "title": "Shape of You",
+        "artists": [
+          "Ed Sheeran"
+        ],
+        "durationMs": 233000,
+        "isrc": "GBAHS1600463",
+        "url": "https://www.deezer.com/track/139470659",
+        "releaseTitle": "Shape of You",
+        "releaseDate": "2017-01-06"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S9",
+    "inputIndex": 8,
+    "isrcRaw": "GBAHS1700200",
+    "isrc": "GBAHS1700200",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "version": null,
+    "durationMs": 233000,
+    "durationRaw": "233000",
+    "recordingType": null,
+    "releaseTitle": "Shape of You",
+    "releaseDate": "2017-01-06",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "review",
+    "severity": "medium",
+    "issueCount": 2,
+    "issueCodes": [
+      "POSSIBLE_DUPLICATE_RECORDING",
+      "REFERENCE_METADATA_MISMATCH"
+    ],
+    "primaryAction": "Review: different ISRCs look like the same recording. Confirm whether they are distinct versions.",
+    "issues": [
+      {
+        "code": "POSSIBLE_DUPLICATE_RECORDING",
+        "severity": "medium",
+        "evidence": {
+          "relatedRowIds": [
+            "S7"
+          ],
+          "relatedCount": 1,
+          "confidence": "strong",
+          "durationCompared": true,
+          "relatedIsrcs": [
+            "GBAHS1600463"
+          ]
+        },
+        "action": "Review: different ISRCs look like the same recording. Confirm whether they are distinct versions."
+      },
+      {
+        "code": "REFERENCE_METADATA_MISMATCH",
+        "severity": "medium",
+        "evidence": {
+          "referenceTitle": "Shape of You (Acoustic) (Acoustic)",
+          "referenceArtists": [
+            "Ed Sheeran"
+          ],
+          "referenceDurationMs": 223000,
+          "matchScore": 75,
+          "coverage": 1,
+          "titleSimilarity": 1,
+          "artistSimilarity": 1,
+          "versionConflict": true,
+          "source": "deezer"
+        },
+        "action": "Review: the reference record for this ISRC has materially different metadata."
+      }
+    ],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:23.871Z",
+      "matchScore": 75,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "141827557",
+        "title": "Shape of You (Acoustic) (Acoustic)",
+        "artists": [
+          "Ed Sheeran"
+        ],
+        "durationMs": 223000,
+        "isrc": "GBAHS1700200",
+        "url": "https://www.deezer.com/track/141827557",
+        "releaseTitle": "Shape of You (Acoustic)",
+        "releaseDate": "2017-02-10"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S10",
+    "inputIndex": 9,
+    "isrcRaw": "USUM7190076",
+    "isrc": null,
+    "isrcFormatValid": false,
+    "isrcNormalization": null,
+    "title": "bad guy",
+    "artist": "Billie Eilish",
+    "version": null,
+    "durationMs": 194088,
+    "durationRaw": "194088",
+    "recordingType": null,
+    "releaseTitle": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+    "releaseDate": "2019-03-29",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "invalid",
+    "severity": "high",
+    "issueCount": 1,
+    "issueCodes": [
+      "INVALID_ISRC_FORMAT"
+    ],
+    "primaryAction": "Check the original code. An ISRC has 12 characters: country (2), registrant (3), year (2), designation (5).",
+    "issues": [
+      {
+        "code": "INVALID_ISRC_FORMAT",
+        "severity": "high",
+        "evidence": {
+          "isrcRaw": "USUM7190076",
+          "reason": "length_11"
+        },
+        "action": "Check the original code. An ISRC has 12 characters: country (2), registrant (3), year (2), designation (5)."
+      }
+    ],
+    "reference": {
+      "status": "notRequested",
+      "provider": null,
+      "retrievedAt": null,
+      "matchScore": null,
+      "bestCandidate": null,
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S11",
+    "inputIndex": 10,
+    "isrcRaw": "",
+    "isrc": null,
+    "isrcFormatValid": false,
+    "isrcNormalization": null,
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "version": null,
+    "durationMs": 203807,
+    "durationRaw": "203807",
+    "recordingType": null,
+    "releaseTitle": "Future Nostalgia",
+    "releaseDate": "2020-03-27",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "review",
+    "severity": "medium",
+    "issueCount": 1,
+    "issueCodes": [
+      "MISSING_ISRC"
+    ],
+    "primaryAction": "Add the ISRC from the source catalog or the distributor delivery.",
+    "issues": [
+      {
+        "code": "MISSING_ISRC",
+        "severity": "medium",
+        "evidence": {},
+        "action": "Add the ISRC from the source catalog or the distributor delivery."
+      }
+    ],
+    "reference": {
+      "status": "notRequested",
+      "provider": null,
+      "retrievedAt": null,
+      "matchScore": null,
+      "bestCandidate": null,
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S12",
+    "inputIndex": 11,
+    "isrcRaw": "GBAHT1901299",
+    "isrc": "GBAHT1901299",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Levitating",
+    "artist": null,
+    "version": null,
+    "durationMs": 203807,
+    "durationRaw": "203807",
+    "recordingType": null,
+    "releaseTitle": "Future Nostalgia",
+    "releaseDate": "2020-03-27",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "review",
+    "severity": "medium",
+    "issueCount": 1,
+    "issueCodes": [
+      "MISSING_ARTIST"
+    ],
+    "primaryAction": "Add the main artist.",
+    "issues": [
+      {
+        "code": "MISSING_ARTIST",
+        "severity": "medium",
+        "evidence": {},
+        "action": "Add the main artist."
+      }
+    ],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:24.027Z",
+      "matchScore": 100,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "1067328532",
+        "title": "Levitating",
+        "artists": [
+          "Dua Lipa"
+        ],
+        "durationMs": 203000,
+        "isrc": "GBAHT1901299",
+        "url": "https://www.deezer.com/track/1067328532",
+        "releaseTitle": "September",
+        "releaseDate": "2020-09-04"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S13",
+    "inputIndex": 12,
+    "isrcRaw": "USSM12209777",
+    "isrc": "USSM12209777",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "version": null,
+    "durationMs": 200455,
+    "durationRaw": "200455",
+    "recordingType": null,
+    "releaseTitle": "Flowers",
+    "releaseDate": "2023-01-13",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "pass",
+    "severity": "info",
+    "issueCount": 1,
+    "issueCodes": [
+      "SAME_ISRC_MULTIPLE_RELEASES"
+    ],
+    "primaryAction": null,
+    "issues": [
+      {
+        "code": "SAME_ISRC_MULTIPLE_RELEASES",
+        "severity": "info",
+        "evidence": {
+          "relatedRowIds": [
+            "S14"
+          ],
+          "relatedCount": 1,
+          "releaseTitles": [
+            "Flowers",
+            "Endless Summer Vacation"
+          ]
+        },
+        "action": "No action needed if these are releases of the same recording."
+      }
+    ],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:24.244Z",
+      "matchScore": 100,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "2105158337",
+        "title": "Flowers",
+        "artists": [
+          "Miley Cyrus"
+        ],
+        "durationMs": 200000,
+        "isrc": "USSM12209777",
+        "url": "https://www.deezer.com/track/2105158337",
+        "releaseTitle": "Flowers",
+        "releaseDate": "2023-01-13"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S14",
+    "inputIndex": 13,
+    "isrcRaw": "USSM12209777",
+    "isrc": "USSM12209777",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "version": null,
+    "durationMs": 200455,
+    "durationRaw": "200455",
+    "recordingType": null,
+    "releaseTitle": "Endless Summer Vacation",
+    "releaseDate": "2023-03-10",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "pass",
+    "severity": "info",
+    "issueCount": 1,
+    "issueCodes": [
+      "SAME_ISRC_MULTIPLE_RELEASES"
+    ],
+    "primaryAction": null,
+    "issues": [
+      {
+        "code": "SAME_ISRC_MULTIPLE_RELEASES",
+        "severity": "info",
+        "evidence": {
+          "relatedRowIds": [
+            "S13"
+          ],
+          "relatedCount": 1,
+          "releaseTitles": [
+            "Flowers",
+            "Endless Summer Vacation"
+          ]
+        },
+        "action": "No action needed if these are releases of the same recording."
+      }
+    ],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:24.244Z",
+      "matchScore": 100,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "2105158337",
+        "title": "Flowers",
+        "artists": [
+          "Miley Cyrus"
+        ],
+        "durationMs": 200000,
+        "isrc": "USSM12209777",
+        "url": "https://www.deezer.com/track/2105158337",
+        "releaseTitle": "Flowers",
+        "releaseDate": "2023-01-13"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S15",
+    "inputIndex": 14,
+    "isrcRaw": "USUG12205736",
+    "isrc": "USUG12205736",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Anti-Hero",
+    "artist": "Taylor Swift",
+    "version": null,
+    "durationMs": 200690,
+    "durationRaw": "200690",
+    "recordingType": null,
+    "releaseTitle": "Midnights",
+    "releaseDate": "2022-10-21",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "review",
+    "severity": "high",
+    "issueCount": 1,
+    "issueCodes": [
+      "ISRC_METADATA_CONFLICT"
+    ],
+    "primaryAction": "Review: the same ISRC carries different recording metadata. Confirm which recording the code belongs to.",
+    "issues": [
+      {
+        "code": "ISRC_METADATA_CONFLICT",
+        "severity": "high",
+        "evidence": {
+          "relatedRowIds": [
+            "S16"
+          ],
+          "relatedCount": 1,
+          "divergentFields": [
+            "version"
+          ],
+          "titleSimilarity": 1,
+          "artistSimilarity": 1
+        },
+        "action": "Review: the same ISRC carries different recording metadata. Confirm which recording the code belongs to."
+      }
+    ],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:24.425Z",
+      "matchScore": 100,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "1976903157",
+        "title": "Anti-Hero",
+        "artists": [
+          "Taylor Swift"
+        ],
+        "durationMs": 200000,
+        "isrc": "USUG12205736",
+        "url": "https://www.deezer.com/track/1976903157",
+        "releaseTitle": "Midnights",
+        "releaseDate": "2022-10-21"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S16",
+    "inputIndex": 15,
+    "isrcRaw": "USUG12205736",
+    "isrc": "USUG12205736",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Anti-Hero (Acoustic Version)",
+    "artist": "Taylor Swift",
+    "version": null,
+    "durationMs": 196000,
+    "durationRaw": "196000",
+    "recordingType": null,
+    "releaseTitle": "Anti-Hero (Acoustic Version)",
+    "releaseDate": "2022-11-25",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "review",
+    "severity": "high",
+    "issueCount": 2,
+    "issueCodes": [
+      "ISRC_METADATA_CONFLICT",
+      "REFERENCE_METADATA_MISMATCH"
+    ],
+    "primaryAction": "Review: the same ISRC carries different recording metadata. Confirm which recording the code belongs to.",
+    "issues": [
+      {
+        "code": "ISRC_METADATA_CONFLICT",
+        "severity": "high",
+        "evidence": {
+          "relatedRowIds": [
+            "S15"
+          ],
+          "relatedCount": 1,
+          "divergentFields": [
+            "version"
+          ],
+          "titleSimilarity": 1,
+          "artistSimilarity": 1
+        },
+        "action": "Review: the same ISRC carries different recording metadata. Confirm which recording the code belongs to."
+      },
+      {
+        "code": "REFERENCE_METADATA_MISMATCH",
+        "severity": "medium",
+        "evidence": {
+          "referenceTitle": "Anti-Hero",
+          "referenceArtists": [
+            "Taylor Swift"
+          ],
+          "referenceDurationMs": 200000,
+          "matchScore": 86.3,
+          "coverage": 1,
+          "titleSimilarity": 1,
+          "artistSimilarity": 1,
+          "versionConflict": true,
+          "source": "deezer"
+        },
+        "action": "Review: the reference record for this ISRC has materially different metadata."
+      }
+    ],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:24.425Z",
+      "matchScore": 86.3,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "1976903157",
+        "title": "Anti-Hero",
+        "artists": [
+          "Taylor Swift"
+        ],
+        "durationMs": 200000,
+        "isrc": "USUG12205736",
+        "url": "https://www.deezer.com/track/1976903157",
+        "releaseTitle": "Midnights",
+        "releaseDate": "2022-10-21"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S17",
+    "inputIndex": 16,
+    "isrcRaw": "GBARL1401524",
+    "isrc": "GBARL1401524",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Uptown Funk (feat. Bruno Mars)",
+    "artist": "Mark Ronson",
+    "version": null,
+    "durationMs": 269666,
+    "durationRaw": "269666",
+    "recordingType": null,
+    "releaseTitle": "Uptown Special",
+    "releaseDate": "2015-01-12",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "pass",
+    "severity": "none",
+    "issueCount": 0,
+    "issueCodes": [],
+    "primaryAction": null,
+    "issues": [],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:24.420Z",
+      "matchScore": 100,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "89779813",
+        "title": "Uptown Funk (feat. Bruno Mars)",
+        "artists": [
+          "Mark Ronson",
+          "Bruno Mars"
+        ],
+        "durationMs": 270000,
+        "isrc": "GBARL1401524",
+        "url": "https://www.deezer.com/track/89779813",
+        "releaseTitle": "Uptown Funk (feat. Bruno Mars)",
+        "releaseDate": "2014-11-10"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S18",
+    "inputIndex": 17,
+    "isrcRaw": "GBBKS1000335",
+    "isrc": "GBBKS1000335",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "version": null,
+    "durationMs": 228293,
+    "durationRaw": "228293",
+    "recordingType": null,
+    "releaseTitle": "21",
+    "releaseDate": "2011-01-24",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "pass",
+    "severity": "none",
+    "issueCount": 0,
+    "issueCodes": [],
+    "primaryAction": null,
+    "issues": [],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:24.599Z",
+      "matchScore": null,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "73068400",
+        "restricted": true,
+        "title": null,
+        "artists": [],
+        "durationMs": null,
+        "isrc": null,
+        "url": "https://www.deezer.com/track/73068400",
+        "releaseTitle": null,
+        "releaseDate": null
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S19",
+    "inputIndex": 18,
+    "isrcRaw": "GBAHS2199999",
+    "isrc": "GBAHS2199999",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Bad Habits",
+    "artist": "Ed Sheeran",
+    "version": null,
+    "durationMs": 231041,
+    "durationRaw": "231041",
+    "recordingType": null,
+    "releaseTitle": "=",
+    "releaseDate": "2021-10-25",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "pass",
+    "severity": "info",
+    "issueCount": 1,
+    "issueCodes": [
+      "REFERENCE_NOT_FOUND"
+    ],
+    "primaryAction": null,
+    "issues": [
+      {
+        "code": "REFERENCE_NOT_FOUND",
+        "severity": "info",
+        "evidence": {
+          "providersChecked": [
+            "deezer"
+          ]
+        },
+        "action": "No reference record found. This does not mean the code is invalid."
+      }
+    ],
+    "reference": {
+      "status": "notFound",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:24.571Z",
+      "matchScore": null,
+      "bestCandidate": null,
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  },
+  {
+    "schemaVersion": "2.0",
+    "rowId": "S20",
+    "inputIndex": 19,
+    "isrcRaw": "GBUM71029604",
+    "isrc": "GBUM71029604",
+    "isrcFormatValid": true,
+    "isrcNormalization": "unchanged",
+    "title": "Bohemian Rhapsody - Remastered 2011",
+    "artist": "Queen",
+    "version": null,
+    "durationMs": 354320,
+    "durationRaw": "354320",
+    "recordingType": null,
+    "releaseTitle": "A Night At The Opera",
+    "releaseDate": "1975-11-21",
+    "upc": null,
+    "label": null,
+    "sourceTrackId": null,
+    "sourcePlatform": null,
+    "auditStatus": "pass",
+    "severity": "none",
+    "issueCount": 0,
+    "issueCodes": [],
+    "primaryAction": null,
+    "issues": [],
+    "reference": {
+      "status": "matched",
+      "provider": "deezer",
+      "retrievedAt": "2026-12-03T04:38:24.955Z",
+      "matchScore": 96.9,
+      "bestCandidate": {
+        "source": "deezer",
+        "id": "3541552051",
+        "title": "Bohemian Rhapsody (Remastered 2011) (Remastered 2011)",
+        "artists": [
+          "Queen"
+        ],
+        "durationMs": 358000,
+        "isrc": "GBUM71029604",
+        "url": "https://www.deezer.com/track/3541552051",
+        "releaseTitle": "Songs You Need To Listen To Before You Die",
+        "releaseDate": "2025-09-12"
+      },
+      "candidates": []
+    },
+    "coverage": "complete",
+    "ruleVersion": "2.0"
+  }
+]
